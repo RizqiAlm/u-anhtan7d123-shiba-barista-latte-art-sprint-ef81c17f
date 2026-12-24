@@ -1,11 +1,11 @@
 # The Portrait Pour
 
-![make.fun competition](https://make.fun/badge/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f.svg)
-![rank](https://make.fun/badge/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f/RizqiAlm/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f/rank.svg)
-![reward](https://make.fun/badge/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f/RizqiAlm/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f/reward.svg)
+[![make.fun · u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f](https://make.fun/badge/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f.svg)](https://make.fun/bounty/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f)
+[![rank](https://make.fun/badge/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f/RizqiAlm/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f/rank.svg)](https://make.fun/bounty/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f)
+[![reward](https://make.fun/badge/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f/RizqiAlm/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f/reward.svg)](https://make.fun/bounty/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f)
 
 Entry for the make.fun bounty **Shiba Barista Latte Art Sprint**:
-https://make.fun/c/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f
+https://make.fun/bounty/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f
 
 A very serious Shiba barista — apron, bow tie, name tag, concentration
 tongue out — pours steamed milk into a ceramic cup, and the latte art
